@@ -1,6 +1,7 @@
 ---
-// The AI app rescue offer: senior engineering help for founders whose AI-built app is stuck,
-// insecure or not ready for real users. Not in the nav; the home page and one blog post link here.
+// The AI app rescue offer: senior engineering help for founders, teams, and businesses whose
+// AI-built app is stuck, insecure or not ready for real users. Not in the nav; the home page and
+// one blog post link here.
 // Settings (booking link, form key) and shared copy live in src/lib/rescue.ts.
 import { Image } from 'astro:assets';
 import CtaTracking from '../components/CtaTracking.astro';
@@ -20,7 +21,7 @@ import { serializeJsonLd, servicePageJsonLd } from '../lib/structured-data';
 
 const title = pageTitle('AI App Rescue for Lovable, Replit & Bolt Apps');
 const description =
-  'Senior engineering help for founders whose AI-built app is stuck, insecure or not ready for real users. Fixes, production reviews, tests and migrations.';
+  'Senior engineering help for founders, teams, and businesses whose AI-built app is stuck, insecure or not ready for real users. Fixes, production reviews, tests and migrations.';
 const jsonLd = servicePageJsonLd({
   name: 'AI App Rescue',
   title,
@@ -40,8 +41,8 @@ const builderList = `${BUILDERS.slice(0, -1).join(', ')} or ${BUILDERS.at(-1)}`;
   <section class="hero" aria-labelledby="rescue-title">
     <h1 id="rescue-title">Built your app with AI? Get it working for real users.</h1>
     <p class="lead">
-      I help founders fix broken logins, payments and deployments, and work out what needs to change
-      before launch.
+      I help founders, teams, and businesses fix broken logins, payments and deployments, and work
+      out what needs to change before launch.
     </p>
     <p class="builders">Built with {builderList}? Start here.</p>
     <div class="actions">
@@ -94,8 +95,8 @@ const builderList = `${BUILDERS.slice(0, -1).join(', ')} or ${BUILDERS.at(-1)}`;
       production needs a different kind of attention.
     </p>
     <p class="meta">
-      This is for founders with an app already built, especially when customers, revenue or a launch
-      date are on the line.
+      This is for founders, teams, and businesses with an app already built, especially when
+      customers, revenue or a launch date are on the line.
     </p>
   </section>
 

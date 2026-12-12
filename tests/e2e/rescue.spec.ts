@@ -93,7 +93,7 @@ test.describe('AI app rescue page', () => {
 
     await expect(
       page.getByRole('link', {
-        name: 'Helping teams and businesses build and ship AI into their products',
+        name: 'Helping founders, teams, and businesses build and ship AI into their products',
       }),
     ).toHaveAttribute('href', PAGE);
   });
