@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-// fixtures/about.html is the original React AboutPage (commit 0fff087) rendered to HTML,
-// with only the two approved product-name fixes applied. The live About page must match
-// its visible text word for word.
+// fixtures/about.html started as the original React AboutPage (commit 0fff087) rendered to
+// HTML. Change it only for copy Mihai has approved: so far the two product-name fixes and the
+// December 2026 LightLoop update. The live About page must match its visible text word for word.
 const approvedHtml = readFileSync(new URL('./fixtures/about.html', import.meta.url), 'utf8');
 
 const normalize = (text: string) => text.replace(/\s+/g, ' ').trim();

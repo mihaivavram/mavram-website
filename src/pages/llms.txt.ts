@@ -14,9 +14,9 @@ const SUMMARY =
 const BACKGROUND =
   "Fifteen years of building software, some of it as CTO. Creator of Fakey, a news literacy tool for Web, Android, and iOS, and winner of the IU Distinguished Master's Thesis Award for work on Fakey and Hoaxy. Studied at Indiana University and Purdue University.";
 const CURRENTLY = [
+  'Growing LightLoop, an AI design platform Mihai founded and runs solo, which turns ideas, sketches, and reference images into concept visuals and 3D models.',
+  'Growing LACRM QuickSync, a SaaS Mihai also founded and runs solo, which keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
   'Helping founders build and ship AI into their products, most recently Cingo Research.',
-  'Growing LACRM QuickSync, a SaaS that keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
-  'Running GamePass Picker, a “Rotten Tomatoes for gaming” with 4,000+ users.',
 ];
 
 // Each page's meta description, except About, whose description is in the first person.
@@ -24,7 +24,7 @@ const PAGE_NOTES: Record<string, string> = {
   '/': 'Background, current work and ways to get in touch.',
   '/cv': 'The resume of Mihai Avram, founder and AI engineer, available as a PDF.',
   '/projects':
-    'Current and past projects by Mihai Avram, including LACRM QuickSync, Cingo Research, Elebase and Fakey.',
+    'Current and past projects by Mihai Avram, including LightLoop, LACRM QuickSync, Cingo Research, Elebase and Fakey.',
   '/blog': BLOG_DESCRIPTION,
   '/publications':
     'Research by Mihai Avram on misinformation, social networks and machine learning, published at CSCW, IEEE and the Harvard Kennedy School Misinformation Review.',
