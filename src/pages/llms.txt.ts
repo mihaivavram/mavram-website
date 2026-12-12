@@ -14,8 +14,8 @@ const SUMMARY =
 const BACKGROUND =
   "Fifteen years of building software, some of it as CTO. Creator of Fakey, a news literacy tool for Web, Android, and iOS, and winner of the IU Distinguished Master's Thesis Award for work on Fakey and Hoaxy. Studied at Indiana University and Purdue University.";
 const CURRENTLY = [
-  'Growing LightLoop, an AI design platform Mihai founded and runs solo, which turns ideas, sketches, and reference images into concept visuals and 3D models.',
-  'Growing LACRM QuickSync, a SaaS Mihai also founded and runs solo, which keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
+  'Growing LightLoop, an AI industrial design platform Mihai acquired and runs solo, which turns ideas, sketches, and reference images into concept visuals and 3D models.',
+  'Growing LACRM QuickSync, a SaaS Mihai founded in 2026, which keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
   'Helping founders build and ship AI into their products, most recently Cingo Research.',
 ];
 
