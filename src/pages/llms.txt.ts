@@ -16,7 +16,7 @@ const BACKGROUND =
 const CURRENTLY = [
   'Growing LightLoop, an AI industrial design platform Mihai acquired and runs solo, which turns ideas, sketches, and reference images into concept visuals and 3D models.',
   'Growing LACRM QuickSync, a SaaS Mihai founded in 2026, which keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
-  'Helping founders build and ship AI into their products, most recently Cingo Research.',
+  'Helping teams and businesses build and ship AI into their products, most recently Cingo Research.',
 ];
 
 // Each page's meta description, except About, whose description is in the first person.
