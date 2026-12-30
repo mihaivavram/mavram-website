@@ -12,7 +12,7 @@ import { PROFILE_LINKS } from '../lib/structured-data';
 const SUMMARY =
   'Mihai Avram is a founder and AI engineer. Through Wholesome Future Labs, Mihai helps companies get AI out of the demo stage and into their actual product.';
 const BACKGROUND =
-  "Fifteen years of building software, some of it as CTO. Creator of Fakey, a news literacy tool for Web, Android, and iOS, and winner of the IU Distinguished Master's Thesis Award for work on Fakey and Hoaxy. Studied at Indiana University and Purdue University.";
+  "15+ years of building software, some of it as CTO. Creator of Fakey, a news literacy tool for Web, Android, and iOS, and winner of the IU Distinguished Master's Thesis Award for work on Fakey and Hoaxy. Studied at Indiana University and Purdue University.";
 const CURRENTLY = [
   'Growing LightLoop, an AI industrial design platform Mihai acquired and is now focused on scaling, which turns ideas, sketches, and reference images into concept visuals and 3D models.',
   'Growing LACRM QuickSync, a SaaS Mihai founded in 2026, which keeps invoicing and financial data in sync between QuickBooks and Less Annoying CRM.',
