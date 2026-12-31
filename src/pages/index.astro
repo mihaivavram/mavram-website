@@ -25,9 +25,9 @@ const latestPosts = (await getPosts()).slice(0, 3);
       class="headshot"
       src={headshot}
       alt="Headshot of Mihai Avram"
-      width={96}
-      height={96}
-      densities={[1, 2]}
+      width={112}
+      height={112}
+      densities={[1, 2, 3]}
       loading="eager"
     />
     <h1>Founder &amp; AI Engineer</h1>
@@ -172,8 +172,8 @@ const latestPosts = (await getPosts()).slice(0, 3);
 <style>
   .headshot {
     display: block;
-    width: 5.5rem;
-    height: 5.5rem;
+    width: 7rem;
+    height: 7rem;
     margin-bottom: 1.75rem;
     border-radius: 50%;
     object-fit: cover;
